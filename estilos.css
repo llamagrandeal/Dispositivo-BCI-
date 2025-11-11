@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    background-color: #003366;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
+
+/* ===== MENÚ ===== */
+nav ul {
+    list-style: none;
+    margin: 10px 0 0 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ===== SECCIONES ===== */
+section {
+    display: none;
+    padding: 40px;
+}
+
+/* Se muestra la sección al hacer clic en el menú */
+:target {
+    display: block;
+}
+
+/* Si no hay ninguna seleccionada, mostrar introducción */
+body:not(:has(:target)) #introduccion {
+    display: block;
+}
+
+/* ===== TÍTULOS ===== */
+h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+h2, h3 {
+    color: #003366;
+}
+
+/* ===== CONTENIDO TEXTO + FOTO ===== */
+.contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.texto {
+    width: 60%;
+    text-align: justify;
+}
+
+.marco-foto {
+    width: 35%;
+    height: 220px;
+    border: 2px solid #003366;
+    border-radius: 8px;
+    background-color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.marco-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ===== SECCIONES SIN FOTO ===== */
+.contenido:not(:has(.marco-foto)) .texto {
+    width: 100%;
+}
+
+/* ===== ENLACES ===== */
+a {
+    color: #003366;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== MÁS INFORMACIÓN ===== */
+#mas-info {
+    text-align: center;
+}
+
+#mas-info a {
+    display: inline-block;
+    margin: 15px 0;
+    font-weight: bold;
+}
